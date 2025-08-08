@@ -1,0 +1,16 @@
+Operação: Cálculos binomiais para n=15, p=0.85, k=10
+Resultado: Probabilidade: 0.0617, Resultado principal: False (Probabilidade: 6.17%, Resultado principal: False)
+Tabela Bruta de Distribuição de Frequências:
+x	Probabilidade
+0	0.0000
+1	0.0000
+2	0.0000
+3	0.0000
+4	0.0000
+5	0.0000
+6	0.0001
+7	0.0005
+8	0.0030
+9	0.0132
+10	0.0449
+

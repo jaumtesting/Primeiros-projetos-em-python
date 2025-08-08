@@ -1,0 +1,18 @@
+Foram analisados os 4 elementos da lista 
+
+A média é 2.5
+ A mediana é 2.5
+ E por fim a(as) moda(s) é(são):1.
+
+O 1º Quartil é igual a 1.75
+
+ O 2º Quartil é igual a 2.5
+
+ O terceiro quartil é igual a 3.25. 
+Visao Geral
+1111
+Análise final
+Quantidade de Uniformes comprada no total: 40 
+ 
+A maior quantidade de uniformes comprados é referente à cor Azul:
+Unforme Azul:10 Unidades

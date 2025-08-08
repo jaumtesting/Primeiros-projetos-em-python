@@ -1,0 +1,14 @@
+Operação: Cálculos binomiais para n=10, p=0.2, k=5
+Resultado: Probabilidade (%): 0.9936, Resultado principal: True (Probabilidade (%): 99.36%, Resultado principal: True)
+Tabela Bruta de Distribuição de Frequências:
+x (Eventos)	Probabilidade (%)
+0	0.1074
+1	0.2684
+2	0.3020
+3	0.2013
+4	0.0881
+5	0.0264
+
+Operação: Cálculos normais para média=15.0, desvio padrão=10.0, valor=12.0
+Resultado: Probabilidade (%): 0.3821, Resultado principal: False (Probabilidade (%): 38.21%, Resultado principal: False)
+

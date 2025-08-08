@@ -1,0 +1,50 @@
+with open('dados.txt', 'r') as arquivo:
+    dados = arquivo.read().splitlines()
+
+# Remove os caracteres especiais e transforma os valores em inteiros
+dados_tratados = [int(valor.replace(',', '').replace('.', '')) for valor in dados]
+
+
+
+def media(x):
+    totalfun = len(x)
+    a = 0
+    #soma de valores da lista, seguida da divisão do total de número presentes nela. resultado = média
+    for valor in x:
+        a += valor
+    result = a/totalfun
+    print(f"A méda dos números listados é: {result}")
+    
+media(dados_tratados)
+###########################################################################################################
+
+def moda(b):
+    x=[]
+    for valor in b:
+        result= b.count(valor)
+        x.append(result)
+    
+    a = max(x)
+    z = []
+    
+    for val in b:
+        while not b.count(val) < a :
+            y = b.count(val)
+            if y == a:
+                z.append(int(val))
+                break
+        
+    if a > 0 and a < 2 :
+        print(f" Resultado: Moda simples = {z[0]} ")
+        print(f"A moda aparece: {a} vezes na lista")
+    
+    elif a > 1 and a < 3 :
+        print(f" Resultado: Bimodal = {z[0]} ")
+        print(f"A moda aparece: {a} Vezes na lista")
+   
+    elif a > 2:
+        print(f" Resultado: Multimodal = {z[0]} ")
+        print(f"A moda aparece: {a} Vezes na lista")
+moda(dados_tratados)
+
+
